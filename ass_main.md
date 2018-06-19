@@ -37,6 +37,6 @@ Suggested read:
 
 # Navigation
 
-Go to Next section: [Set up your assembly directory](assembling.md)
+Go to Next section: [Set up your assembly directory](assembling)
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
