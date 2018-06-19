@@ -51,8 +51,6 @@ Now importantly, these assembled sequences still have the average technology (ON
 
 # Navigation
 
-Go to Next section: [[Visualize your assembly | asm_viz]].
-
-Go to Next section: [[Polishing | polish_nano]] .
+Go to Next section: [[Visualize your assembly | asm_viz]]
 
 Return to [[Main page | Home ]]
