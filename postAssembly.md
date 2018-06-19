@@ -106,7 +106,7 @@ If we have enough time, download it, install it and load your genome alongside w
 Here an example with Canu - first all fragments assembled independently with ONT
 
 
-
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/ONT_miniasm_rawNucmer.png)
 ![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/ONT_miniasm_rawNucmer.png)
 
 and similarly with PACBIO
