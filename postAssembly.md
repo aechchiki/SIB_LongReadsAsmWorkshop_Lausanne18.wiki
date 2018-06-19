@@ -105,18 +105,20 @@ If we have enough time, download it, install it and load your genome alongside w
 
 Here an example with Canu - first all fragments assembled independently with ONT
 
-![](../media/ONT_miniasm_rawNucmer.png)
+
+
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/ONT_miniasm_rawNucmer.png)
 
 and similarly with PACBIO
 
-![](../media/PB_miniasm_rawNucmer.png)
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/PB_miniasm_rawNucmer.png)
 
 
 another nice way to visualize this, Dot [link](https://github.com/dnanexus/dot):
 
     python3 ../software/DotPrep.py --delta MyPrefix.delta
 
-![](../media/DotCanuFragments.png)
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/DotCanuFragments.png)
 
 
 It further contains another piece of the mummer suite `dnadiff` which summarizes the above in quantitative numbers:
