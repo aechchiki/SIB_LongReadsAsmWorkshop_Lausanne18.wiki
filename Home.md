@@ -10,7 +10,7 @@
 
 This material should provide a first-steps support on how to operate with long reads using command line tools. The goal is to provide a starting point for researchers that are familiar with next generation data and Unix operations but new to long read sequencing and genome assembly.
 
-* [[Learning objectives | learning_objectives.md]]
+* [[Learning objectives | learning_objectives]]
 
 # Table of content
 
@@ -19,7 +19,7 @@ This material should provide a first-steps support on how to operate with long r
   * [[UNIX refresh | unix]]
 * Pre-assembly
   * [[Data | bio.md]]
-  * [[Working groups | work.md]]
+  * [[Working groups | work]]
 * Assembly
   * [[Getting started | ass_main]]
   * [[Assembling | assembling]]
