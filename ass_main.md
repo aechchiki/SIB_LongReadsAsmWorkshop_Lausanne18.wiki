@@ -37,6 +37,6 @@ Suggested read:
 
 # Navigation
 
-But first! Go to the Next section [[Assess your reads| ass_reads]]
+Go to the Next section [[Assess your reads| ass_reads]]
 
 Return to [[Main page | Home]]
