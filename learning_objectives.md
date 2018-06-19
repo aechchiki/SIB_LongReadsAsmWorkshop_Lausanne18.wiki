@@ -11,7 +11,7 @@ At the end of this hands-on session, the participants are expected to have learn
 - to assemble genomic reads into contigs
 - to compare the assembled contigs to the reference for the analyzed species
 - to evaluate genome completeness (remapping, coverage analysis, BUSCO)
-- to predict coding genes (Maker)
+- to predict coding genes (Augustus)
 - the usage and theory behind the used software
 
 # Navigation
