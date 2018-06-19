@@ -13,3 +13,7 @@ At the end of this hands-on session, the participants are expected to have learn
 - to evaluate genome completeness (remapping, coverage analysis, BUSCO)
 - to predict coding genes (Maker)
 - the usage and theory behind the used software
+
+# Navigation
+
+Return to [[Main page | Home]]
