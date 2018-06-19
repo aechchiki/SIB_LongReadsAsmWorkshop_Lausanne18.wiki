@@ -18,7 +18,7 @@ This material should provide a first-steps support on how to operate with long r
   * Vital-IT [[connexion| vitalit]] & [[setup| setup_vitalit]] 
   * [[UNIX refresh | unix]]
 * Pre-assembly
-  * [[Data | bio.md]]
+  * [[Data | bio]]
   * [[Working groups | work]]
 * Assembly
   * [[Getting started | ass_main]]
