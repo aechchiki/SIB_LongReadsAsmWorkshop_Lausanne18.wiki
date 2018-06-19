@@ -9,7 +9,7 @@ You can find .zip containers of binaries for Mac, Linux and Windows in the softw
 There are a few dependencies which are described in `.txt` files within these containers. If it does not work off straight, don't worry we will visualize a few ones together.
 
 ## Example 
-![Visualization example](https://gitlab.isb-sib.ch/eschmid/LongReadAssemblyWorkshop/raw/master/media/bandage_miniasmPB1.png)
+![Visualization example](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/bandage_miniasmPB1.png)
 
 
  # Navigation
