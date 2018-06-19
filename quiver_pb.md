@@ -1,4 +1,8 @@
-1st we have to map again the BAM files onto the assembly. This does not work with the extracted FASTA files but the original BAM files only. And it only works with the PacBio in-house tool blasr which is more sensitive than minimap2 but slower. The below used pbalign is essentially a wrapper from PacBio which maps and indexes the alignments.
+Importantly, quiver is not only piling up a consensus sequence but it does local re-assembly of the regions.
+
+1st we have to map again the BAM files onto the assembly. 
+
+This does not work with the extracted FASTA files but the original BAM files only. And it only works with the PacBio in-house tool blasr which is more sensitive than minimap2 but slower. The below used pbalign is essentially a wrapper from PacBio which maps and indexes the alignments.
 
 ```
 bsub -q lr_course -n 8 -R "span[hosts=1]" "/scratch/beegfs/monthly/eschmid/smrtlink/smrtcmds/bin/pbalign PB_chrom4_S${i}.bam PB_chrom4_S${i}.miniasm.fasta  PB_chrom4_S${i}.miniasm.pbalign.bam"
