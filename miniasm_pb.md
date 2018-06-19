@@ -4,7 +4,7 @@ This section is relevant to [group IDs](work) 1-4.
 
 ## Note
 
-In the next steps, we will describe the assembly itself for both ONT and PacBio.
+In the next steps, we will describe the assembly itself.
 Take note that the variable `$i` represents the fragment on which you are working. Thus, you need to:
  - replace `${i}` by your group number
  - define globally i to your group number (e.g. `i=3`)
