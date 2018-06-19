@@ -23,7 +23,7 @@ This material should provide a first-steps support on how to operate with long r
   * [[Data | bio]]
   * [[Working groups | work]]
 * Assembly
-  * [[Introduction| ass_main]]
+  * [[Assembly | ass_main]]
   * [[Assess your reads | ass_reads]]
     * [[PacBio reads | ass_reads_pb]]
     * [[Nanopore reads | ass_reads_nano]]
