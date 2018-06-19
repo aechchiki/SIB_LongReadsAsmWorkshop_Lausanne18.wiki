@@ -54,6 +54,4 @@ Now importantly, these assembled sequences still have the average PacBio error r
 
 Go to Next section: [[Visualize your assembly | asm_viz]].
 
-Go to Next section: [[Polishing | polish_pb]].
-
 Return to [[Main page | Home ]]
