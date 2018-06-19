@@ -52,7 +52,13 @@ We will first assess the reads which we have in order to get a feeling for
  - theoretical coverage
  - N50 read length
 
- --->>> add something here!
+E.g.
+
+    bsub -q lr_course "module add R/latest; software/assesV4.2.pl -s 1 -t 1 -i PB_chrom4_S${i}.reads.fasta -p > PB_chrom4_S${i}.reads.txt"
+
+and similar with ONT
+
+    bsub -q lr_course "module add R/latest; software/assesV4.2.pl -s 1 -t 1 -i PB_chrom4_S${i}.reads.fasta -p > ONT_chrom4_S${i}.reads.txt"
 
 ## PacBio & miniasm
 
