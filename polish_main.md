@@ -9,8 +9,8 @@ As a general polishing software suitable for assemblies issue from long-reads, w
 
 We will also use technology-specific polishers, much more efficient in cleaning residual errors: 
 
-- [Quiver](https://github.com/PacificBiosciences/GenomicConsensus) from PacBio 
-- [Nanopolish](https://github.com/jts/nanopolish) or Nanopore
+- [Quiver](https://github.com/PacificBiosciences/GenomicConsensus) for PacBio 
+- [Nanopolish](https://github.com/jts/nanopolish) for Nanopore
 
 # Tutorials
 
