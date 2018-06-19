@@ -7,4 +7,4 @@
 
 # Navigation
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
