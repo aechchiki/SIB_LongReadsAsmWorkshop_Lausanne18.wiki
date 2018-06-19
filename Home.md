@@ -25,6 +25,10 @@ This material should provide a first-steps support on how to operate with long r
   * [[Assembling | assembling]]
   * [[Assembly visualization | asm_viz]]
   * [[Assembly polishing | polish_main]]
+    * [[Racon: PacBio data | racon_pb]]
+    * [[Racon: Nanopore data | racon_nano]]
+    * [[Quiver: PacBio data | quiver_pb]]
+    * [[Nanopolish: Nanopore data | nanopolish_nano]]
 * Post-assembly
 
 Your feedback is important to us and greatly appreciated.
