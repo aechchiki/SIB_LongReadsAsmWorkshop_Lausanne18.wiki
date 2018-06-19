@@ -38,5 +38,9 @@ This material should provide a first-steps support on how to operate with long r
     * [[Quiver: PacBio data | quiver_pb]]
     * [[Nanopolish: Nanopore data | nanopolish_nano]]
 * [[Post-assembly | postass_main]]
+  * [[Telomeric repeats| Telomeric repeats]]
+  * [[Remapping of raw reads| Remapping of raw reads]]
+  * [[BUSCO| BUSCO]]
+  * [[Mummer| Mummer]]
 
-Your feedback is important to us and greatly appreciated.
+Your feedback is important to us and greatly appreciated. You can open [an issue](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/issues) for this purpose
