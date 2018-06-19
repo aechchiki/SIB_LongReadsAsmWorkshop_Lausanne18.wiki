@@ -11,12 +11,15 @@ Take note that the variable `$i` represents the fragment on which you are workin
 
 # Assembly
 
+With the nanopore data we are a bit low in coverage which prevents correct assembly of the fragment 1 and fragment 2 with standard settings.
+We will try to overcome this using `correctedErrorRate=0.105` as recommended by the [canu wiki](http://canu.readthedocs.io/en/latest/quick-start.html)
+
 This time, please initiate a `screen` session prior to command execution:
 
 ```
 screen
 module add UHTS/Assembler/canu/1.6;
-canu  -nanopore-raw ONT_chrom4_S${i}.reads.fasta  -d CanuONT${i} -p ONT${i} genomeSize=5m
+canu  -nanopore-raw ONT_chrom4_S${i}.reads.fasta  -d CanuONT${i} -p ONT${i} genomeSize=5m correctedErrorRate=0.105
 ```
 
 This will generate a new directory `CanuONT{i}` and write assembly files in there.
