@@ -50,17 +50,10 @@ It was from fragment 4 which is ~5Mbp large. This means we have a theoretical co
 
 ![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/pbS4_reads.png)
 
-# Tutorials
-
-You're now ready to launch the assembly itself!
-
-According your [group ID](work), follow the tutorial:
- - [Miniasm: Nanopore data](miniasm_nano)
- - [Canu: Nanopore data](canu_nano)
-
+Now let's setup the assembly directory.
 
 # Navigation
 
-Go to Next section: Choose any of the above (Tutorials).
+Go to Next section: [[Assembling| assembling]]
 
 Return to [[Main page | Home ]]
