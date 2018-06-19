@@ -37,6 +37,6 @@ This material should provide a first-steps support on how to operate with long r
     * [[Racon: Nanopore data | racon_nano]]
     * [[Quiver: PacBio data | quiver_pb]]
     * [[Nanopolish: Nanopore data | nanopolish_nano]]
-* Post-assembly
+* [[Post-assembly | postass_main]]
 
 Your feedback is important to us and greatly appreciated.
