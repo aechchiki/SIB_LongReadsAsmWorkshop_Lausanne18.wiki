@@ -37,6 +37,6 @@ Suggested read:
 
 # Navigation
 
-Go to Next section: [Set up your assembly directory](assembling)
+But first! Go to the Next section [[Assess your reads| ass_reads]]
 
 Return to [[Main page | Home]]
