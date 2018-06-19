@@ -38,19 +38,19 @@ The `gfa` format is very useful as it keeps the assembly path and how elements a
 The next script are very lightweight and can quickly be executed without bsub!
 
 ```
-  awk '/^S/{print ">"$2"\n"$3}' ONT_chrom4_S${i}.miniasm.gfa | fold > ONT_chrom4_S${i}.miniasm.fasta
-
+awk '/^S/{print ">"$2"\n"$3}' ONT_chrom4_S${i}.miniasm.gfa | fold > ONT_chrom4_S${i}.miniasm.fasta
 ```
 
 ```
-  software/assesV4.2.pl -t 1 -s 1 -i ONT_chrom4_S${i}.miniasm.fasta -l -p > ONT_chrom4_S${i}.miniasm.assess.txt;
-
+software/assesV4.2.pl -t 1 -s 1 -i ONT_chrom4_S${i}.miniasm.fasta -l -p > ONT_chrom4_S${i}.miniasm.assess.txt
 ```
 
 # Done!
 
+Now importantly, these assembled sequences still have the average technology (ONT) error rate. In order to make it more usable, we have to go through polishing. In general, polishing takes a lot of time - often more time than the assembly itself (especially with miniasm).
+
 # Navigation
 
-Go to Next section: [].
+Go to Next section: [[Polishing | polish_nano]] .
 
 Return to [[Main page | Home ]]
