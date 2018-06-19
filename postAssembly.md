@@ -47,6 +47,12 @@ I did a similar prediction on the chromosome4 from TAIR, which will allow us to 
 
 We get 4341 predicted genes and proteins for the reference chromosome 4.
 
+Now we can actually address the question how many of the proteins which are supposed to be there - are actually there.
+Lets first split the Augustus output into GFF annotation & protein FASTA file first:
+
+bsub -q lr_course "software/parse_Augustus_outV2.pl MyAssembly.Augustus.gff MyAssembly.Augustus.fasta MyAssembly.Augustus.Annotation.gff"
+
+
 ## BUSCO
 
 Here at the example of the entire CHR4 as present in TAIR10, so that we can later compare our results to what we expect to find from the reference.
