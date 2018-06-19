@@ -48,6 +48,8 @@ software/assesV4.2.pl -t 1 -s 1 -i PB_chrom4_S${i}.miniasm.fasta -l -p > PB_chro
 
 # Done!
 
+Now importantly, these assembled sequences still have the average PacBio error rate (>12%). In order to make it more usable, we have to go through polishing. In general, polishing takes a lot of time - often more time than the assembly itself (especially with miniasm).
+
 # Navigation
 
 Go to Next section: [[Visualize your assembly | asm_viz]].
