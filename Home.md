@@ -25,7 +25,9 @@ This material should provide a first-steps support on how to operate with long r
 * Assembly
   * [[Introduction| ass_main]]
   * [[Prepare your working directory | assembling]]
-  * [[Assess your reads | ass_reads]]
+  * Assess your reads
+    * [[PacBio reads | ass_reads_pb]]
+    * [[Nanopore reads | ass_reads_nano]]
   * [[Assembling | assembling]]
     * [[Miniasm: PacBio data | miniasm_pb]]
     * [[Miniasm: Nanopore data | miniasm_nano]]
