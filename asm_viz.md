@@ -1,0 +1,19 @@
+# Visualization of the assembly graph
+
+Both Canu and Miniasm generate genome assembly graphs in `.gfa` format which you can visualize e.g. with [Bandage](https://github.com/rrwick/Bandage/wiki).
+
+You can find .zip containers of binaries for Mac, Linux and Windows in the software folder in your working directory or from the [official download page](http://rrwick.github.io/Bandage/). You can try to download these locally on your computer and execute them.
+
+## Warning
+
+There are a few dependencies which are described in `.txt` files within these containers. If it does not work off straight, don't worry we will visualize a few ones together.
+
+## Example 
+![Visualization example](https://gitlab.isb-sib.ch/eschmid/LongReadAssemblyWorkshop/raw/master/media/bandage_miniasmPB1.png)
+
+
+ # Navigation
+
+Go to Next section: [[Polishing | polish_main]].
+
+Return to [[Main page | Home ]]
