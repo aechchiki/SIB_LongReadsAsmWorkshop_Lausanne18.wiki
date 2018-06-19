@@ -17,7 +17,7 @@ Make sure you carefully read [Vital-IT setup](setup_vitalit) section!
 
 # Map reads 
 
-We can use Minimap2 again in order to map the reads:
+We can use [minimap2](https://github.com/lh3/minimap2) again in order to map the reads:
 
 ```
 bsub -q lr_course -n 10 -R "span[hosts=1]" "module add UHTS/Analysis/minimap2/2.8; \
