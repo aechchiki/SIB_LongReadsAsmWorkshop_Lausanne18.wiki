@@ -9,6 +9,6 @@ Groups 5-8 will work on Nanopore data.
 
 # Navigation
 
-Go to Next section: [Genome Assembly](ass_main.md)
+Go to Next section: [Genome Assembly](ass_main)
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
