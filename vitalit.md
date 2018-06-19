@@ -36,6 +36,6 @@ You are in!
 
 # Navigation
 
-Go to [Set up & use working directory in Vital-IT](setup_vitalit.md)
+Go to [Set up & use working directory in Vital-IT](setup_vitalit)
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
