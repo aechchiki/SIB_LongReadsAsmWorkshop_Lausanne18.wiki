@@ -18,13 +18,15 @@ Make sure you carefully read [Vital-IT setup](setup_vitalit) section!
 # Overlapping
 
 ```
-bsub -q lr_course -n 5 -R "span[hosts=1]" "module add UHTS/Analysis/minimap2/2.8; minimap2 -x ava-pb -t 5 PB_chrom4_S${i}.reads.fasta PB_chrom4_S${i}.reads.fasta > PB_chrom4_S${i}.overlap.paf"
+bsub -q lr_course -n 5 -R "span[hosts=1]" "module add UHTS/Analysis/minimap2/2.8; 
+    minimap2 -x ava-pb -t 5 PB_chrom4_S${i}.reads.fasta PB_chrom4_S${i}.reads.fasta > PB_chrom4_S${i}.overlap.paf"
 ```
 
 # Assembly
 
 ```
-bsub -q lr_course "module add UHTS/Analysis/miniasm/0.2.r159.dirty; miniasm -f PB_chrom4_S${i}.reads.fasta PB_chrom4_S${i}.overlap.paf -R  > PB_chrom4_S${i}.miniasm.gfa"
+bsub -q lr_course "module add UHTS/Analysis/miniasm/0.2.r159.dirty; \
+    miniasm -f PB_chrom4_S${i}.reads.fasta PB_chrom4_S${i}.overlap.paf -R  > PB_chrom4_S${i}.miniasm.gfa"
 ```
 
 # Format conversion
