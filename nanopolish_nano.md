@@ -1,1 +1,11 @@
-Unfortunately we dont have the raw data available to do native ONT olishing with nanopolish. If you have any data though, I installed the software on the cluster for the future.
+# Polish your Nanopore assembly: Nanopolish 
+
+This section is relevant to [group IDs](work) 5-8.
+
+# Oh no!
+
+Unfortunately we don't have the raw data available to do native ONT olishing with nanopolish. If you have any data though, I installed the software on the cluster for the future.
+
+# Navigation
+
+Return to [[Main page | Home ]]
