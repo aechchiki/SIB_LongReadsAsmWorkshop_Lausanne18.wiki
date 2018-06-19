@@ -15,7 +15,7 @@ This material should provide a first-steps support on how to operate with long r
 # Table of content
 
 * Computation platform
-  * [Vital-IT](vitalit.md)
+  * [Vital-IT | vitalit]
   * [UNIX refresh](unix.md)
 * Pre-assembly
   * [Data](bio.md)
