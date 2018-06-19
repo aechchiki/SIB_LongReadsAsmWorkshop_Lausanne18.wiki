@@ -50,6 +50,6 @@ software/assesV4.2.pl -t 1 -s 1 -i PB_chrom4_S${i}.miniasm.fasta -l -p > PB_chro
 
 # Navigation
 
-Go to Next section: [].
+Go to Next section: [[Polishing | polish_pb]].
 
 Return to [[Main page | Home ]]
