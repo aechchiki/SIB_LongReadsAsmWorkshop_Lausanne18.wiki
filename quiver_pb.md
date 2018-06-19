@@ -22,8 +22,8 @@ Importantly, quiver is not only piling up a consensus sequence but it does local
 Fisrt, we still have to map again the BAM files onto the assembly. This does not work with the extracted FASTA files but the original BAM files only. And it only works with the PacBio in-house tool [Blasr](https://github.com/PacificBiosciences/blasr) which is more sensitive than [minimap2](https://github.com/lh3/minimap2) but slower. We use here [pbalign](https://github.com/PacificBiosciences/pbalign), which is essentially a wrapper from PacBio which maps and indexes the alignments:
 
 ```
-bsub -q lr_course -n 8 -R "span[hosts=1]" "/scratch/beegfs/monthly/eschmid/smrtlink/smrtcmds/bin/pbalign PB_chrom4_S${i}.bam PB_chrom4_S${i}.miniasm.fasta PB_chrom4_S${i}.miniasm.pbalign.bam"
-
+bsub -q lr_course -n 8 -R "span[hosts=1]" "/scratch/beegfs/monthly/eschmid/smrtlink/smrtcmds/bin/pbalign \
+    PB_chrom4_S${i}.bam PB_chrom4_S${i}.miniasm.fasta PB_chrom4_S${i}.miniasm.pbalign.bam"
 ```
 
 # Index
@@ -31,7 +31,8 @@ bsub -q lr_course -n 8 -R "span[hosts=1]" "/scratch/beegfs/monthly/eschmid/smrtl
 For [Quiver](https://github.com/PacificBiosciences/GenomicConsensus) to run, we need to index the assemblies with [samtools](https://github.com/samtools/samtools):
 
 ```
-bsub -q lr_course "module add UHTS/Analysis/samtools/1.4; samtools faidx PB_chrom4_S${i}.miniasm.fasta "
+bsub -q lr_course "module add UHTS/Analysis/samtools/1.4; \
+    samtools faidx PB_chrom4_S${i}.miniasm.fasta "
 ```
 
 # Polish
@@ -39,7 +40,8 @@ bsub -q lr_course "module add UHTS/Analysis/samtools/1.4; samtools faidx PB_chro
 Next, we can run the consensus algorithm "arrow" on it:
 
 ```
-bsub -q lr_course -n 8 -R "span[hosts=1]"  "/scratch/beegfs/monthly/eschmid/smrtlink/smrtcmds/bin/quiver PB_chrom4_S${i}.miniasm.pbalign.bam --referenceFilename PB_chrom4_S${i}.miniasm.fasta -o PB_chrom4_S${i}.miniasm.arrow.fasta --diploid -j 8 --algorithm arrow --fast"
+bsub -q lr_course -n 8 -R "span[hosts=1]"  "/scratch/beegfs/monthly/eschmid/smrtlink/smrtcmds/bin/quiver \
+    PB_chrom4_S${i}.miniasm.pbalign.bam --referenceFilename PB_chrom4_S${i}.miniasm.fasta -o PB_chrom4_S${i}.miniasm.arrow.fasta --diploid -j 8 --algorithm arrow --fast"
 ```
 
 Note: here we chose here the option `--fast` which is not ideal for your genome of interest and was only picked due to time constraints.
