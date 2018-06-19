@@ -1,4 +1,4 @@
-## Working on the cluster
+# Working on the cluster
 
 You can find [here](https://edu.sib.swiss/course/view.php?name=Vital-IT_Infrastructure_Usage) some documentation describing in detail the usage of the cluster.
 
@@ -59,8 +59,8 @@ You can monitor jobs according [LSF rules](https://www.ibm.com/support/knowledge
 
 # Navigation
 
-Go to Next section: [Pre-assembly steps](bio.md)
+Go to Next section: [Pre-assembly steps](bio)
 
-Get a [Unix refresh](unix.md)
+Get a [Unix refresh](unix)
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
