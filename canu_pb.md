@@ -32,8 +32,6 @@ We used a [screen](https://www.gnu.org/software/screen/manual/screen.html) to ru
 
 # Navigation
 
-Go to Next section: [[Visualize your assembly | asm_viz]].
-
-Go to Next section: [[Polishing | polish_pb]].
+Go to Next section: [[Visualize your assembly | asm_viz]]
 
 Return to [[Main page | Home ]]
