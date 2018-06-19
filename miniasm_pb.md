@@ -1,6 +1,6 @@
 # Assemble your PacBio data: Miniasm
 
-This section is relevant to [group ID](documentation/work.md) 1-4.
+This section is relevant to [group IDs](work) 1-4.
 
 ## Note
 
@@ -8,6 +8,12 @@ In the next steps, we will describe the assembly itself for both ONT and PacBio.
 Take note that the variable `$i` represents the fragment on which you are working. Thus, you need to:
  - replace `${i}` by your group number
  - define globally i to your group number (e.g. `i=3`)
+
+## Reminder
+
+*NEVER* launch jobs on front-end, always submit jobs through LSF bsub (script or command-line). 
+
+Make sure you carefully read [Vital-IT setup](setup_vitalit) section! 
 
 # Overlapping
 
