@@ -39,6 +39,7 @@ This material should provide a first-steps support on how to operate with long r
     * [[Nanopolish: Nanopore data | nanopolish_nano]]
 * [[Post-assembly | postass_main]]
   * [[Telomeric repeats| Telomeric repeats]]
+  * [[Gene prediction|Gene prediction]]
   * [[Remapping of raw reads| Remapping of raw reads]]
   * [[BUSCO| BUSCO]]
   * [[Mummer| Mummer]]
