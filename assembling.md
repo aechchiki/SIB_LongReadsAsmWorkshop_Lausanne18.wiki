@@ -5,10 +5,9 @@ Remember from [Previous section](ass_main) that, for each group:
  - all of you can go through the Miniasm assembly
  - only one of you may proceed to the Canu assembly
 
+Before we start with the assembly process we have to provide some kind of structure to our data.
 
 # Initial setup
-
-Before we start with the assembly process we have to provide some kind of structure to our data.
 
 1. Navigate to your working directory:  
 
