@@ -1,6 +1,8 @@
 # Assemble your PacBio data: Canu
 
-This section is relevant to [group IDs](work) 1-4. Please only execute 1 Canu assembly per group!
+This section is relevant to [group IDs](work) 1-4. 
+
+Please *only* execute 1 Canu assembly per group!
 
 ## Note
 
