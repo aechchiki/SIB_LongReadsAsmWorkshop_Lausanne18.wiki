@@ -83,4 +83,4 @@ According your [group ID](work), follow the tutorial:
 
  Go to Next section: Choose any of the above (Tutorials).
 
- Return to [Main page](README.md)
+Return to [[Main page | Home ]]
