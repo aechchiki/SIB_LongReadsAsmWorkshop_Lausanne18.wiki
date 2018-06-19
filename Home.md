@@ -23,6 +23,10 @@ This material should provide a first-steps support on how to operate with long r
 * Assembly
   * [[Getting started | ass_main]]
   * [[Assembling | assembling]]
+    * [[Miniasm: PacBio data | miniasm_pb]]
+    * [[Miniasm: Nanopore data | miniasm_nano]]
+    * [[Canu: PacBio data | canu_pb]]
+    * [[Canu: Nanopore data | canu_nano]]
   * [[Assembly visualization | asm_viz]]
   * [[Assembly polishing | polish_main]]
     * [[Racon: PacBio data | racon_pb]]
