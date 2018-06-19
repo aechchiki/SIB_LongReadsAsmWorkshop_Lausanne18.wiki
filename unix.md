@@ -87,6 +87,6 @@ Don't hesitate to learn more about Unix commands using man pages!
 
 # Navigation
 
-Go to Next section: [Pre-assembly steps](bio.md)
+Go to Next section: [Pre-assembly steps](bio)
 
-Return to [Main page](README.md)
+Return to [[Main page | Home]]
