@@ -17,6 +17,6 @@ Here is the output of Bandage for PacBio assembly using Miniasm for group 1.
 
  # Navigation
 
-Go to Next section: [[Polishing | polish_main]].
+Go to Next section: [[Polishing | polish_main]]
 
 Return to [[Main page | Home ]]
