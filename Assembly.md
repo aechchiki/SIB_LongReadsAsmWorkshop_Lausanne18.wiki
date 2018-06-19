@@ -81,6 +81,9 @@ For example:
 Which tells us that we have ~10'000 raw reads with a total length of ~124 Mbp and a N50 of 20kbp.
 It was from fragment 4 which is ~5Mbp large. This means we have a theoretical coverage of 124/5= 25x coverage.
 
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/pbS4_reads.png)
+
+
 ## PacBio & miniasm
 
 Overlapping:
@@ -171,7 +174,7 @@ If it does not work, dont worry we will visualize a few ones together.
 
 Example of Miniasm PacBio fragment 1:
 
-![](../media/bandage_miniasmPB1.png)
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/bandage_miniasmPB1.png)
 
 
 
