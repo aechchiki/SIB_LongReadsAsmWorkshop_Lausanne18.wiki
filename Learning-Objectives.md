@@ -17,8 +17,3 @@ At the end of this hands-on session, the participants are expected to have learn
 # Navigation
 
 Return to [[Main page | Home]]
-
-
-# Navigation
-
-Return to [[Main page | Home]]
