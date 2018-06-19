@@ -1,31 +1,40 @@
 
 # Post assembly steps
 
-Now each group assembled their pieces and we will combine them.
 
-concatination of the assembled pieces:
 
-    bsub -q lr_course "cat ONT_chrom4_S*.miniasm.racon.fasta > ONT_MINIASM_RACON.assembly.fasta"
+**Important**: from now on, commands will not be explicit anymore but general and you have to adapt them for your need!
+
+Now each group assembled their pieces and we will combine them for the further analysis.
+
+Again we will split this exercise into 8 groups who will analyse different assemblies:
+
+PacBio 
+
+ 1. miniasm raw
+ 2. miniasm racon
+ 3. miniasm quiver
+ 4. canu raw
+ 5. canu quiver
+
+ONT
+
+ 6. miniasm raw
+ 7. miniasm racon
+ 8. canu raw
+
+So for each of the assemblies we have to do now the similar steps first:
+
+
+concatenation of the assembled pieces:
+
+    bsub -q lr_course "cat assembly1.fasta assembly2.fasta assembly3.fasta assembly4.fasta > MyCombined.assembly.fasta"
 
 The problem now is that we get many sequences which are having the same name - crashing many programs.
 Lets fix this:
 
 
-    bsub -q lr_course "../software/correct_fasta_format.pl -i ONT_MINIASM_RACON.assembly.fasta -r -p ONT > ONT_MINIASM_RACON.assembly.corrected.fasta"
-
-
-
-
-Lets similarly fuse the assembled pieces from Canu
-
-    bsub -q lr_course "cat CanuPB*/PB*.contigs.fasta > CanuAssembledFragments.fasta"
-
-Just to be safe, we rename the headers:
-
-    bsub -q lr_course "../software/correct_fasta_format.pl -i CanuAssembledFragments.fasta -r -p CanuPB  > CanuAssembledFragments.corrected.fasta"
-
-
-**Important**: from now on, commands will not be explicit anymore but general and you have to adapt them for your need!
+    bsub -q lr_course "../software/correct_fasta_format.pl -i MyCombined.assembly.fasta -r -p MyPrefix > MyCombined.assembly.corrected.fasta"
 
 
 ## Telomer repeats
