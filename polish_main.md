@@ -8,4 +8,4 @@ In general, the tool quiver from PacBio is much more efficient in cleaning resid
 
 For all polishing tools, we 1st have to map reads onto the assembly which is then used to generate consensus sequences.
 
-![test](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/tree/master/media/ONT_miniasm_rawNucmer.png)
+![test](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/ONT_miniasm_rawNucmer.png)
