@@ -19,7 +19,7 @@ From this publication, we have the following data available from ENA:
 
 We will try to assemble the chromosome 4 from *Arabidopsis* ( ~20 Mbp: the smallest chromosome).
 
-We reported [here](documentation/preAssembly.md) the steps to subset reads from chromosome 4 from the whole raw dataset. If time allows, we will repeat the sub-setting of chromosomal reads together.
+We reported [here](preAssembly.md) the steps to subset reads from chromosome 4 from the whole raw dataset. If time allows, we will repeat the sub-setting of chromosomal reads together.
 
 In short, the following steps have been executed:
 
