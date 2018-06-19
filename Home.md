@@ -24,7 +24,7 @@ This material should provide a first-steps support on how to operate with long r
   * [[Working groups | work]]
 * Assembly
   * [[Introduction| ass_main]]
-  *[[Prepare your working directory | assembling]]
+  * [[Prepare your working directory | assembling]]
   * [[Assess your reads | ass_reads]]
   * [[Assembling | assembling]]
     * [[Miniasm: PacBio data | miniasm_pb]]
