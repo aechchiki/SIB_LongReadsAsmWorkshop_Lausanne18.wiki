@@ -10,7 +10,11 @@ concatination of the assembled pieces:
 The problem now is that we get many sequences which are having the same name - crashing many programs.
 Lets fix this:
 
+
     bsub -q lr_course "../software/correct_fasta_format.pl -i ONT_MINIASM_RACON.assembly.fasta -r -p ONT > ONT_MINIASM_RACON.assembly.corrected.fasta"
+
+
+
 
 Lets similarly fuse the assembled pieces from Canu
 
@@ -50,8 +54,9 @@ We get 4341 predicted genes and proteins for the reference chromosome 4.
 Now we can actually address the question how many of the proteins which are supposed to be there - are actually there.
 Lets first split the Augustus output into GFF annotation & protein FASTA file first:
 
-bsub -q lr_course "software/parse_Augustus_outV2.pl MyAssembly.Augustus.gff MyAssembly.Augustus.fasta MyAssembly.Augustus.Annotation.gff"
+    bsub -q lr_course "software/parse_Augustus_outV2.pl MyAssembly.Augustus.gff MyAssembly.Augustus.fasta MyAssembly.Augustus.Annotation.gff"
 
+    bsub -q lr_course -n 5 -R "span[hosts=1]" "module add SequenceAnalysis/SequenceAlignment/fasta/36.3.8f;  ggsearch36  -b 1 -d 0 -E 1e-5 -m 8 -T 5 $subject $reference > $ID_subject.ggsearch.out
 
 ## BUSCO
 
