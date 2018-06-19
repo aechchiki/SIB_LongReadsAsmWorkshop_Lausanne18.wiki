@@ -1,6 +1,6 @@
 # Getting ready for assembly
 
-Remember from [Previous section](documentation/ass_main.md) that, for each group:
+Remember from [Previous section](ass_main) that, for each group:
 
  - all of you can go through the Miniasm assembly
  - only one of you may proceed to the Canu assembly
@@ -10,15 +10,40 @@ Remember from [Previous section](documentation/ass_main.md) that, for each group
 
 Before we start with the assembly process we have to provide some kind of structure to our data.
 
-1. Navigate to your working directory:  `cd scratch/cluster/monthly/`
+1. Navigate to your working directory:  
 
-2. Generate a folder with the name of your userID: `mkdir <username>`
+```
+cd scratch/cluster/monthly/
+```
 
-3. Navigate into that new directory: `cd <username>`
+2. Generate a folder with the name of your userID: 
 
-4. According your [group ID](documentation/work.md), copy the long reads for your group into that folder from:  `/scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/PACBIO` or `/scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/ONT`
+```
+mkdir <username>
+```
 
-5. You'll need also to copy some working scripts: `cp -R /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/software .`
+3. Navigate into that new directory: 
+
+```
+cd <username>
+```
+
+4. According your [group ID](work), thus whether you'll be using PacBio or nanopore data, copy the long reads for your group into that folder from:  
+
+```
+/scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/PACBIO
+```
+or 
+
+```
+/scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/ONT
+```
+
+5. You'll need also to copy some working scripts from: 
+
+```
+/scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/software
+```
 
 ## Note
 
@@ -32,18 +57,26 @@ Take note that the variable `$i` represents the fragment on which you are workin
 
 We will describe here two working examples to fetch data for PacBio or Nanopore to your current working directory (point 4 here above):
 
-- Group 3 (PacBio, fragment 3): `cp /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/PACBIO/PB_chrom4_S3.reads.fasta .`
+- Group 3 (PacBio, fragment 3): 
 
-- Group 5 (ONT, fragment 1): `cp /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/ONT/ONT_chrom4_S1.reads.fasta .`
+```
+cp /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/PACBIO/PB_chrom4_S3.reads.fasta .
+```
+
+- Group 5 (ONT, fragment 1): 
+
+```
+cp /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/ONT/ONT_chrom4_S1.reads.fasta .
+```
 
 
 # Tutorials
 
-According your [group ID](documentation/work.md), follow the tutorial:
- - [Miniasm: PacBio data](documentation/miniasm_pb.md)
- - [Miniasm: Nanopore data](documentation/miniasm_nano.md)
- - [Canu: PacBio data](documentation/canu_pb.md)
- - [Canu: Nanopore data](documentation/canu_nano.md)
+According your [group ID](work), follow the tutorial:
+ - [Miniasm: PacBio data](miniasm_pb)
+ - [Miniasm: Nanopore data](miniasm_nano)
+ - [Canu: PacBio data](canu_pb)
+ - [Canu: Nanopore data](canu_nano)
 
 
  # Navigation
