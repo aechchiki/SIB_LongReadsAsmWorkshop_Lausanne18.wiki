@@ -45,14 +45,6 @@ or
 /scratch/beegfs/monthly/eschmid/workshop_assembly/ATH/software
 ```
 
-## Note
-
-In the next step, we will describe the assembly itself for both ONT and PacBio.
-Take note that the variable `$i` represents the fragment on which you are working. Thus, you need to:
- - replace `${i}` by your group number
- - define globally i to your group number (e.g. `i=3`)
-
-
 ## Working example
 
 We will describe here two working examples to fetch data for PacBio or Nanopore to your current working directory (point 4 here above):
