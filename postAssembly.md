@@ -67,24 +67,24 @@ Therefore we use ggsearch from the fasta-suite.
 `-b 1` reports only the best hit, `-d 0` suppress reporting of alignments, `-E  1e-5` limits results to an E-score lower than this one, `-m 8` reports in a blast-similar format which looks similar than this one:
 
 
-PB_chrom41_g10  NC_003075.7_g9  40.60   699     278     231     1       605     1       562     1.3e-17 36.3     
-PB_chrom41_g22  NC_003075.7_g21 47.56   374     129     128     1       302     1       318     5.3e-20 35.6     
-PB_chrom41_g60  NC_003075.7_g67 49.09   371     112     151     1       292     1       299     1.6e-09 30.2     
+    PB_chrom41_g10  NC_003075.7_g9  40.60   699     278     231     1       605     1       562     1.3e-17 36.3     
+    PB_chrom41_g22  NC_003075.7_g21 47.56   374     129     128     1       302     1       318     5.3e-20 35.6     
+    PB_chrom41_g60  NC_003075.7_g67 49.09   371     112     151     1       292     1       299     1.6e-09 30.2     
 
 With the following meaning of the columns
 
- 1. 	 qseqid 	 query (e.g., gene) sequence id
- 2. 	 sseqid 	 subject (e.g., reference genome) sequence id
- 3. 	 pident 	 percentage of identical matches
- 4. 	 length 	 alignment length
- 5. 	 mismatch 	 number of mismatches
- 6. 	 gapopen 	 number of gap openings
- 7. 	 qstart 	 start of alignment in query
- 8. 	 qend 	 end of alignment in query
- 9. 	 sstart 	 start of alignment in subject
- 10. 	 send 	 end of alignment in subject
- 11. 	 evalue 	 expect value
- 12. 	 bitscore 	 bit score
+  1. qseqid 	 query (e.g., gene) sequence id
+  2. sseqid 	 subject (e.g., reference genome) sequence id
+  3. pident 	 percentage of identical matches
+  4. length 	 alignment length
+  5. mismatch 	 number of mismatches
+  6. gapopen 	 number of gap openings
+  7. qstart 	 start of alignment in query
+  8. qend 	 end of alignment in query
+  9. sstart 	 start of alignment in subject
+  10. send 	 end of alignment in subject
+  11. evalue 	 expect value
+  12. bitscore 	 bit score
 
 
 ## BUSCO
