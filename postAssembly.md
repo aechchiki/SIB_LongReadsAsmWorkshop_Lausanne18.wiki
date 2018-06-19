@@ -86,6 +86,14 @@ With the following meaning of the columns
   11. evalue 	 expect value
   12. bitscore 	 bit score
 
+We can then assess how many of our query proteins got a global match: 
+
+    awk '{print $1}' MyAssembly.Augustus.ggsearch.out | sort | uniq  | wc -l
+
+And similarly the other way around how many unique ones from the reference had a global match:
+
+    awk '{print $2}' MyAssembly.Augustus.ggsearch.out | sort | uniq  | wc -l
+
 
 ## BUSCO
 
