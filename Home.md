@@ -23,6 +23,7 @@ This material should provide a first-steps support on how to operate with long r
 * Assembly
   * [[Getting started | ass_main]]
   * [[Assembling | assembling]]
+  * [[Assembly visualization | asm_viz]]
   * [[Polishing | polishing]]
 * Post-assembly
 
