@@ -42,8 +42,8 @@ This material should provide a first-steps support on how to operate with long r
 * [[Post-assembly | postass_main]]
   * [[Telomeric repeats| Telomeric repeats]]
   * [[Gene prediction|Gene prediction]]
-  * [[Remapping of raw reads| Remapping of raw reads]]
   * [[BUSCO| BUSCO]]
+  * [[Remapping of raw reads| Remapping of raw reads]]
   * [[Mummer| Mummer]]
 
 Your feedback is important to us and greatly appreciated. You can open [an issue](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/issues) for this purpose
