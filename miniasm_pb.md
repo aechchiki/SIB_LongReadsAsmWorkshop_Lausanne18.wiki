@@ -42,7 +42,7 @@ awk '/^S/{print ">"$2"\n"$3}' PB_chrom4_S${i}.miniasm.gfa | fold > PB_chrom4_S${
 ```
 
 ```
-software/assesV4.2.pl -t 1 -s 1 -i PB_chrom4_S${i}.miniasm.fasta -l -p > PB_chrom4_S${i}.miniasm.assess.txt
+module add R/latest; software/assesV4.2.pl -t 1 -s 1 -i PB_chrom4_S${i}.miniasm.fasta -l -p > PB_chrom4_S${i}.miniasm.assess.txt
 ```
 
 
