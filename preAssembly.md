@@ -75,10 +75,10 @@ Interestingly, there are a few white regions in the heatmap indicating that ther
 
 Lets now split the chromosome into 4 to build later 4 groups in the course:
 
-0-5 Mbp
-4-9 Mbp
-8-14 Mbp
-13-End Mbp
+- 0-5 Mbp
+- 4-9 Mbp
+- 8-14 Mbp
+- 13-End Mbp
 
 As we generate 4 overlapping regions we hopefully can later stitch them together again.
 
@@ -169,11 +169,12 @@ Now we want to extract the reads in FASTA for the assembly. There are many ways 
 
 I used my own script (available but with no guarantee !)
 
+```
 for i in {1..4};
 do
      bsub "software/extract_scaffold_version4.pl  -i ONT_chrom4_S${i}.reads -f ont.fasta -s > ONT_chrom4_S${i}.reads.fasta " &
 done
-
+```
 
 # Navigation
 
