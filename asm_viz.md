@@ -18,7 +18,7 @@ Here is the output of Bandage for PacBio assembly using Miniasm for group 1.
 
 Convert sam to  binary 
 
-    bsub  -q lr_course  "module add UHTS/Analysis/samtools/1.4; samtools view ONT_chrom4_S1.miniasm.remap.sam | samtools order -o ONT_chrom4_S1.miniasm.remap.bam"
+    bsub  -q lr_course  "module add UHTS/Analysis/samtools/1.4; samtools view -h ONT_chrom4_S1.miniasm.remap.sam | samtools sort -o ONT_chrom4_S1.miniasm.remap.bam"
 
 Index the bam file
 
