@@ -21,7 +21,7 @@ This time, please initiate a `screen` session prior to command execution:
 ```
 screen
 module add UHTS/Assembler/canu/1.6;
-canu  -nanopore-raw ONT_chrom4_S${i}.reads.fasta  -d CanuONT${i} -p ONT${i} genomeSize=5m correctedErrorRate=0.105
+canu  -nanopore-raw ONT_chrom4_S${i}.reads.fasta  -d CanuONT${i} -p ONT${i} genomeSize=5m correctedErrorRate=0.105 gridOptions="-q lr_course"
 ```
 
 This will generate a new directory `CanuONT{i}` and write assembly files in there.
