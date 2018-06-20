@@ -1,4 +1,4 @@
-First, run Mummer.
+First, run [Mumer](http://mummer.sourceforge.net/).
 
     bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; nucmer ../chrom4.fasta MyAssembly.fasta -p MyPrefix "
 
