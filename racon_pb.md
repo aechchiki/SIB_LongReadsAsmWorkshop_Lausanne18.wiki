@@ -37,7 +37,7 @@ bsub -q lr_course -n 5 -R "span[hosts=1]" -m "cpt129 cpt131 cpt132 cpt133 cpt171
 
 # Navigation
 
-Go to Next section: 
+Go to Next section: [Post-Assembly](postass_main)
 
 Return to [[Main page | Home ]]
 
