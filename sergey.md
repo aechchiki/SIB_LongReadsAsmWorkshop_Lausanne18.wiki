@@ -59,6 +59,24 @@ Run mash
 * Rapid screen, real-time selection, resistance profiling
 
 
+Mash result
+
+```
+IDY	#Match	MedianCount Significance p-value	Genome Name
+
+0.999952	999/1000 	10 	0 NZ-511145-Escherichia_coli_str._K_12_substr._MG1655.fna 
+0.999952 	999/1000 	10 	0 GCF_000952955.1-Escherichia_coli.fna 
+0.999952 	999/1000 	10 	0 GCF_000750555.1-Escherichia_coli_BW25113.fna 
+0.999952 	999/1000 	10 	0 GCF_000146735.1-Escherichia_coli_str._K_12_substr._MG1655star
+0.999952 	999/1000 	11 	0 NG-562-Escherichia_coli.fna 
+0.999952 	999/1000 	 9 	0 NZ-1343836-Escherichia_coli_O157_H7_str._F8092B.fna 
+1 	1000/1000 	10 	0 NZ-1343836-Escherichia_coli_O157_H7_str._F8092B.fna 
+1 	1000/1000 	11	 0 NC-562-pCM959-Escherichia_coli.fna 
+1 	1000/1000 	13 	0 NG-562-pSH2-Escherichia_coli.fna 
+1 	532/532 	10 	0 NG-562-pCB1-Escherichia_coli.fna 
+```
+
+
 ## Nucmer for comparison
 
 ```
