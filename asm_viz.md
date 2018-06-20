@@ -18,11 +18,11 @@ Here is the output of Bandage for PacBio assembly using Miniasm for group 1.
 
 Convert sam to  binary 
 
-    bsub "module add UHTS/Analysis/samtools/1.4; samtools view ONT_chrom4_S1.miniasm.remap.sam | samtools order -o ONT_chrom4_S1.miniasm.remap.bam"
+    bsub  -q lr_course  "module add UHTS/Analysis/samtools/1.4; samtools view ONT_chrom4_S1.miniasm.remap.sam | samtools order -o ONT_chrom4_S1.miniasm.remap.bam"
 
 Index the bam file
 
-    bsub "module add UHTS/Analysis/samtools/1.4; samtools index ONT_chrom4_S1.miniasm.remap.bam"
+    bsub -q lr_course  "module add UHTS/Analysis/samtools/1.4; samtools index ONT_chrom4_S1.miniasm.remap.bam"
 
 calculate the coverage over the assembled pieces
 
