@@ -16,8 +16,12 @@ Here is the output of Bandage for PacBio assembly using Miniasm for group 1.
 
 ## Coverage
 
+    bsub "module add UHTS/Analysis/samtools/1.4; samtools view ONT_chrom4_S1.miniasm.remap.sam | samtools order -o ONT_chrom4_S1.miniasm.remap.bam"
+
+   bsub "module add UHTS/Analysis/samtools/1.4; samtools index ONT_chrom4_S1.miniasm.remap.bam"
+
     bsub  -q lr_course   'module add UHTS/Analysis/BEDTools/2.26.0; \
-    bedtools genomecov -isam PB_chrom4_S${i}.miniasm.remap.sam -bga -g PB_chrom4_S${i}.miniasm.fasta > PB_chrom4_S${i}.miniasm..bedGraph'
+    bedtools genomecov -ibam ONT_chrom4_S${i}.miniasm.remap.bam -bga -g ONT_chrom4_S${i}.miniasm.fasta > ONT_chrom4_S${i}.miniasm..bedGraph'
 
  # Navigation
 
