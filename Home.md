@@ -24,11 +24,11 @@ This material should provide a first-steps support on how to operate with long r
 * Pre-assembly
   * [[Data | bio]]
   * [[Working groups | work]]
-* [[ Assembly | ass_main]]
+* [[ Assembly | assembling]]
   * [[Assess your reads | ass_reads]]
     * [[PacBio reads | ass_reads_pb]]
     * [[Nanopore reads | ass_reads_nano]]
-  * [[Assembling | assembling]]
+  * [[Assembling | ass_main]]
     * [[Miniasm: PacBio data | miniasm_pb]]
     * [[Miniasm: Nanopore data | miniasm_nano]]
     * [[Canu: PacBio data | canu_pb]]
