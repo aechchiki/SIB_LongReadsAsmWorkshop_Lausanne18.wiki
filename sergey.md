@@ -1,5 +1,8 @@
 # Outline 
 
+This is a temporary page for participants to copy-paste the code shown by S. Koren during his tutorial/demo.
+
+
 ## Setup
 
 ```
