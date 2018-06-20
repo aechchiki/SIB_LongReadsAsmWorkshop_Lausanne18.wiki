@@ -169,6 +169,15 @@ diff -bwiy -W 200 asm/asm.report asmTrio/haplotypeK12/asm.report | less
 --     107-   121      8705                                                                        0.9974 0.9658
 ```
 
+## Compare to the reference 
+
+```
+dnadiff -p k12 references/k12.fasta asmTrio/haplotypeK12/asm.contigs.fasta
+dnadiff -p o157 references/o157.fasta asmTrio/haplotypeO157/asm.contigs.fasta
+dnadiff -p combined references/combined.fasta asm/asm.contigs.fasta
+```
+
+
 ## Nucmer for comparison
 
 ```
