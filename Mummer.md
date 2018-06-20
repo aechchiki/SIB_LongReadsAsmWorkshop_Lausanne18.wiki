@@ -1,8 +1,10 @@
-First, run [Mumer](http://mummer.sourceforge.net/).
+First, run [Mummer](http://mummer.sourceforge.net/).
 
-    bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; nucmer ../chrom4.fasta MyAssembly.fasta -p MyPrefix "
+    bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; \
+        nucmer ../chrom4.fasta MyAssembly.fasta -p MyPrefix "
 
-    bsub -q lr_course "module add UHTS/Analysis/mummer/4.0.0beta1; mummerplot --layout --large  --postscript MyPrefix.delta -p MyPrefix"
+    bsub -q lr_course "module add UHTS/Analysis/mummer/4.0.0beta1; \
+        mummerplot --layout --large  --postscript MyPrefix.delta -p MyPrefix"
 
 **Important**: due to an unsolved bug with gnuplot this command does **not** succeed. It generates though the intermediate file which we can plot.
 
