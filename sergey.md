@@ -76,6 +76,28 @@ IDY	#Match	MedianCount Significance p-value	Genome Name
 1 	532/532 	10 	0 NG-562-pCB1-Escherichia_coli.fna 
 ```
 
+Commonly varied parameters
+
+```
+corMhapSensitivity=high/normal/low
+	- auto-set based on coverage, increase for heterozygous genomes (1.5+% divergence)
+
+corOutCoverage=40/all
+	- increase for heterozygous genomes
+
+corMinCoverage=0/2/4
+	- decrease for low coverage (<=30x) or very heterozygous higher coverage genome
+
+correctedErrorRate=0.045/0.105
+	- Sequel data/nanopore data use 0.105
+
+batOptions="-dg 3 -db 3 -dr 1 -ca 500 -cp 50”
+	- set if heterozygous genomes, separates haplotypes
+-fast
+	- experimental parameters to maximize speed, recommended for smaller nanopore genomes
+
+```
+
 
 ## Nucmer for comparison
 
