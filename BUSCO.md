@@ -2,8 +2,8 @@ Here at the example of the entire CHR4 as present in TAIR10, so that we can late
 
       module add UHTS/Analysis/busco/3.0.2;
 
-This will automatically load the package [Augustus](http://bioinf.uni-greifswald.de/augustus/) for gene prediction
-Unfortunately it needs though the permission to write in the config folder of Augustus where species specific models are kept.
+This will automatically load the package [Augustus](http://bioinf.uni-greifswald.de/augustus/) for gene prediction. Unfortunately it needs though the permission to write in the config folder of Augustus where species specific models are kept.
+
 Therefore, you can find as well an Augustus installation in the local `software` folder.
 So, we need to make BUSCO aware of this updated config directory:
 
