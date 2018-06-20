@@ -16,7 +16,7 @@ This material should provide a first-steps support on how to operate with long r
 
 * Computation platform
   * Vital-IT: 
-    * [[Connect to Vital-IT| vitalit]] 
+    * [[Connect to Vital-IT| vitalit_connect]] 
     * [[Setup your environment| setup_vitalit]] 
   * [[UNIX refresh | unix]]
 * Pre-assembly
