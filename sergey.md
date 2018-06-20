@@ -49,8 +49,13 @@ Run mash
 
 ```
 bsub -q lr_course "./mash-Linux64-v2.0/mash screen 				\
-	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
-	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail > file.out"
+	refseq.genomes+plasmid.k21s1000.msh F1.fasta > mash.out"
+```
+
+And a bit of postprocessing...
+
+```
+cat mash.out | awk '{if ($1 >= 0.995) print $0}' | sort -gk1 | tail > file.out
 ```
 
 * Default Mash score uses union of sketches to estimate Jaccard
