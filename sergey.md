@@ -98,6 +98,29 @@ batOptions="-dg 3 -db 3 -dr 1 -ca 500 -cp 50”
 
 ```
 
+## Compare reports 
+
+```
+diff -bwiy -W 200 asmTrio/haplotype*/asm.report |less
+[CORRECTION/READS] 			       [CORRECTION/READS]
+--                                                          --
+-- In gatekeeper store './asm.gkpStore':                    -- In gatekeeper store './asm.gkpStore’:
+--   Found 72166 reads. 			      | --   Found 76561 reads.
+--   Found 226368430 bases (45.27 times coverage).	      | --   Found 256991726 bases (51.39 times coverage)
+…
+
+
+diff -bwiy -W 200 asm/asm.report asmTrio/haplotypeK12/asm.report | less
+[CORRECTION/READS]                                    [CORRECTION/READS]
+--                                                     --
+-- In gatekeeper store './asm.gkpStore':               -- In gatekeeper store './asm.gkpStore’:
+--   Found 150464 reads.                             | --   Found 72166 reads.
+--   Found 486141309 bases (97.22 times coverage).   | --   Found 226368430 bases (45.27 times coverage).
+…
+
+
+```
+
 
 ## Nucmer for comparison
 
