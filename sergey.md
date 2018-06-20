@@ -50,6 +50,13 @@ Run mash
 	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail
 ```
 
+* Default Mash score uses union of sketches to estimate Jaccard
+* Screen keeps reference sketches in memory and marks k-mers appearing in stream
+  * Score based on smaller sequence, not union
+  * Support protein searches (6-frame translation)
+
+* Low memory footprint (<5gb) for RefSeq
+* Rapid screen, real-time selection, resistance profiling
 
 
 ## Nucmer for comparison
