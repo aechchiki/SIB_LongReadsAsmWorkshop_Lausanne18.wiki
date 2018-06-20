@@ -24,7 +24,7 @@ Emanuel prepared a script for you!
 
 ```
 bsub -q lr_course "module add R/latest; \ 
-    software/assesV4.2.pl -s 1 -t 1 -i PB_chrom4_S${i}.reads.fasta -p > ONT_chrom4_S${i}.reads.txt"
+    software/assesV4.2.pl -s 1 -t 1 -i ONT_chrom4_S${i}.reads.fasta -p > ONT_chrom4_S${i}.reads.txt"
 ```
 
 Upon execution, you'll get two output files:
