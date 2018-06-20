@@ -14,6 +14,8 @@ This material should provide a first-steps support on how to operate with long r
 
 # Table of content
 
+* Sergey's [[Hands-on|sergey]]
+
 * Computation platform
   * Vital-IT: 
     * [[Connect to Vital-IT| vitalit_connect]] 
