@@ -48,6 +48,6 @@ Note: here we chose here the option `--fast` which is not ideal for your genome 
 
 # Navigation
 
-Go to Next section: 
+Go to Next section: [Post-Assembly](postass_main)
 
 Return to [[Main page | Home ]]
