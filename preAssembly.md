@@ -55,7 +55,7 @@ Which has to be indexed as well
 Important: the `-x map-ont` or pb specifies which data-type we are providing.
 
 
-# update below!
+# Coverage
 
 We can visualize now the coverage in order to get an idea whether we have gaps or repeats for each data set.
 
@@ -129,7 +129,6 @@ Again, this is in principle similar than above except that we dont need to subse
 cat  extractRegionsONT.sh
 
 
-
 #!/bin/bash
 #BSUB -e PBsplitting.error.txt
 #BSUB -e PBsplitting.infor.txt
@@ -144,10 +143,10 @@ samtools view ONTonATH.bam "4:13000000-18585056" | awk '{if(/Basecall/ ) print $
 There is a small but important difference here. Previously we took only reads with the SAM flag "0" which would be unambigious matches. Here we take everything as we have much less data than with the PacBio.
 
 
-## extract the subreads as FASTA for Miniasm (or Canu)
+## Extract the subreads as FASTA for Miniasm (or Canu)
 
 
-### pacbio
+### PacBio
 
 This is similar to the above where we extract all reads from the `BAM` file
 
@@ -174,3 +173,8 @@ for i in {1..4};
 do
      bsub "software/extract_scaffold_version4.pl  -i ONT_chrom4_S${i}.reads -f ont.fasta -s > ONT_chrom4_S${i}.reads.fasta " &
 done
+
+
+# Navigation
+
+Return to [[Main page | Home ]]
