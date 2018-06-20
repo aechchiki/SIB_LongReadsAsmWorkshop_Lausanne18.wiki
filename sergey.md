@@ -40,7 +40,7 @@ bsub -q lr_course "canu -p asm -d asm 			\
 ```
 
 
-## Mash screen for QC
+## Mash screen for QC & Nucmer for comparison
 
 Run mash
 
@@ -226,14 +226,3 @@ mummerplot -p o157 --large --fat --png o157.1delta 
 mummerplot -p combined --large --fat --png combined.1delta
 
 ```
-
-
-
-## Nucmer for comparison
-
-```
-bsub -q lr_course "./mash-Linux64-v2.0/mash screen 				\
-	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
-	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail"
-```
-
