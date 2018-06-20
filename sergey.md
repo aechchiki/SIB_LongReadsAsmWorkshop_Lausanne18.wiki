@@ -1,3 +1,7 @@
+
+
+```
+
 tar xvzf /scratch/beegfs/monthly/aechchik/LR_koren/inputsAndResults.tar.gz –C ./
 
 
@@ -9,3 +13,4 @@ tar xvf mash-Linux64-v2.0.tar
 
 
 module load UHTS/Analysis/mummer/4.0.0beta1
+```
