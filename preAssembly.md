@@ -1,13 +1,12 @@
 # Pre assembly steps for chrom4
 
-## conversion of reads to FASTA.
-
+## Conversion of reads to FASTA
 
 ### PacBio
 
 PacBio sequencing data come these days in `BAM` format, previously in `h5`.
 To extract the subreads one can use multiple tools.
-Here we use bamtools but there are other options (e.g. DEXTRACTOR)
+Here we use bamtools but there are other options (e.g. [DEXTRACTOR](https://github.com/thegenemyers/DEXTRACTOR))
 
      bsub 'module add UHTS/Analysis/bamtools/2.4.1; \
      bamtools convert -in ../RAW/pb.bam -out SUBREADS/pb.fasta -format fasta'
@@ -29,7 +28,7 @@ This can then be submitted
     bsub < fastq2fasta.sh
 
 
-## mapping reads onto chromosome 4
+## Mapping reads onto chromosome 4
 
 
 Next, we map all reads against the chromosome 4 in order to find reads of interest
@@ -65,7 +64,7 @@ We can visualize now the coverage in order to get an idea whether we have gaps o
 
 
       bsub   -q lr_course  'module add UHTS/Analysis/BEDTools/2.26.0;\
-      bedtools genomecov -ibam ONTonATH.bam -bga -g ../chrom4.fasta > ONTonATH.coverage.bedGraph '
+        bedtools genomecov -ibam ONTonATH.bam -bga -g ../chrom4.fasta > ONTonATH.coverage.bedGraph '
 
 ![](../media/coverageChrom4.png)
 
@@ -81,7 +80,7 @@ Lets now split the chromosome into 4 to build later 4 groups in the course:
 8-14 Mbp
 13-End Mbp
 
-As we generate 4 overlapping regions we hopefully can later stich them together again.
+As we generate 4 overlapping regions we hopefully can later stitch them together again.
 
 Now we want all the read names which are associated with reads matching to each region:
 
