@@ -13,7 +13,7 @@ Take note that the variable `$i` represents the fragment on which you are workin
 
 *NEVER* launch jobs on front-end, always submit jobs through LSF bsub (script or command-line). 
 
-Make sure you carefully read [Vital-IT setup](setup_vitalit) section! 
+Make sure you carefully read [Vital-IT setup](vitalit_setup) section! 
 
 # Overlapping
 
