@@ -112,6 +112,9 @@ Here at the example of the entire CHR4 as present in TAIR10, so that we can late
 
 This will automatically load the package [Augustus](http://bioinf.uni-greifswald.de/augustus/) for gene prediction
 Unfortunately it needs though the permission to write in the config folder of Augustus where species specific models are kept.
+
+### Genome wide
+
 Therefore, you can find as well an Augustus installation in the local `software` folder.
 So, we need to make BUSCO aware of this updated config directory:
 
@@ -132,6 +135,16 @@ This should give us a result similar to the one below which was on the chromosom
      INFO    1440 Total BUSCO groups searched
 
 Obviously it is not surprising to find many missing as we have only 1 chromosome analyzed.
+
+### Proteome specific
+
+So instead of running BUSCO on the entire genome we can run it as well on our predicted genes.
+This will give us an indication how good our gene prediction worked and likely as well whether we have many genes which were incomplete.
+
+    bsub -q lr_course -n 5 -R "span[hosts=1]" "module add UHTS/Analysis/busco/3.0.2; \
+     export AUGUSTUS_CONFIG_PATH=$PWD/software/augustus-3.2.3/config/; \
+     python /software/UHTS/Analysis/busco/3.0.2/scripts/run_BUSCO.py -i MyPredictedProteins.fasta -o MyPrefix -l software/embryophyta_odb9 -m prot -c 5 -sp arabidopsis"
+
 
 ## Remapping of raw reads
 
