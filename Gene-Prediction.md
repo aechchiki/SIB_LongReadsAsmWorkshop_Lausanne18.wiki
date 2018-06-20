@@ -1,4 +1,4 @@
-[Augustus](http://augustus.gobics.de/) needs a model in order to predict correctly genes in an organism.
+[Augustus](http://bioinf.uni-greifswald.de/augustus/) needs a model in order to predict correctly genes in an organism.
 Even then, the number of 100% correctly predicted genes will likely never exceed 50-60% currently.
 
 If one does not have a model, one has to provide external data and build one (verify as well). This is a long and tedious process.
