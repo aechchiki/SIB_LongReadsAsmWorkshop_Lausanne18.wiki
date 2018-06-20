@@ -15,7 +15,7 @@ module load UHTS/Analysis/mummer/4.0.0beta1
 
 ## Assemble with and without binning
 
-# With binning 
+### With binning 
 
 ```
 
@@ -28,7 +28,7 @@ trioCanu -p asm -d asmTrio			\
 
 ```
 
-# Het params
+### Het params
 
 ```
 canu -p asm -d asm 			\
