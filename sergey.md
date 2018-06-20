@@ -19,24 +19,24 @@ module load UHTS/Analysis/mummer/4.0.0beta1
 
 ```
 
-trioCanu -p asm -d asmTrio			\
+bsub -q lr_course "trioCanu -p asm -d asmTrio			\
 	genomeSize=5m 			\
 	-haplotypeK12 K12.parental.fasta   	\
 	-haplotypeO157 O157.parental.fasta 	\
 	-pacbio-raw F1.fasta  -s spec.file	\
-	> trio.out 2>&1
+	> trio.out 2>&1"
 
 ```
 
 ### Het params
 
 ```
-canu -p asm -d asm 			\
+bsub -q lr_course "canu -p asm -d asm 			\
 	genomeSize=5m 			\
 	corOutCoverage=all 		\
 	corMhapSensitivity=high		\
 	-pacbio-raw F1.fasta  -s spec.file	\
-	> asm.out 2>&1
+	> asm.out 2>&1"
 ```
 
 
@@ -45,9 +45,9 @@ canu -p asm -d asm 			\
 Run mash
 
 ```
-./mash-Linux64-v2.0/mash screen 				\
+bsub -q lr_course "./mash-Linux64-v2.0/mash screen 				\
 	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
-	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail
+	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail"
 ```
 
 * Default Mash score uses union of sketches to estimate Jaccard
@@ -178,15 +178,62 @@ dnadiff -p combined references/combined.fasta asm/asm.contigs.fasta
 ```
 
 
+```
+less combined.report
+
+NUCMER                               
+			[REF]              [QRY]
+[Sequences]
+TotalSeqs                          4                  287
+AlignedSeqs                3(75.00%)         287(100.00%)
+UnalignedSeqs              1(25.00%)             0(0.00%)
+[Bases]
+TotalBases                  10238036              9045426
+AlignedBases        10099531(98.65%)      8927944(98.70%)
+UnalignedBases         138505(1.35%)        117482(1.30%)
+[Alignments]
+1-to-1                           315                  315
+TotalLength                  8864037              8862940
+AvgLength                   28139.80             28136.32
+AvgIdentity                    99.57                99.57
+
+```
+
+```
+diff -bwiy k12.report o157.report
+
+NUCMER				     NUCMER                               
+		   [REF]                [QRY]	  	                 [REF]                [QRY]
+[Sequences]				     [Sequences]
+TotalSeqs                          1                    5     |	TotalSeqs                          3                   33
+AlignedSeqs               1(100.00%)            1(20.00%)     |	AlignedSeqs                2(66.67%)          33(100.00%)
+UnalignedSeqs               0(0.00%)            4(80.00%)     |	UnalignedSeqs              1(33.33%)             0(0.00%)
+[Bases]				     [Bases]
+TotalBases                   4643559              4663994     |	TotalBases                   5594477              5739128
+AlignedBases         4630802(99.73%)      4640291(99.49%)     |	AlignedBases         5449625(97.41%)      5605844(97.68%)
+UnalignedBases          12757(0.27%)         23703(0.51%)     |	UnalignedBases         144852(2.59%)        133284(2.32%)
+[Alignments]				     [Alignments]
+1-to-1                            18                   18     |	1-to-1                            99                   99
+TotalLength                  4637745              4637699     |	TotalLength                  5452143              5452096
+AvgLength                  257652.50            257649.94     |	AvgLength                   55072.15             55071.68
+AvgIdentity                    99.98                99.98     |	AvgIdentity                    99.91                99.91
+
+```
+
+```
+mummerplot -p k12 --large --fat --png k12.1delta 
+mummerplot -p o157 --large --fat --png o157.1delta 
+mummerplot -p combined --large --fat --png combined.1delta
+
+```
+
+
+
 ## Nucmer for comparison
 
 ```
-./mash-Linux64-v2.0/mash screen 				\
+bsub -q lr_course "./mash-Linux64-v2.0/mash screen 				\
 	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
-	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail
-
-
-
-
-
+	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail"
 ```
+
