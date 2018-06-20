@@ -42,6 +42,13 @@ canu -p asm -d asm 			\
 
 ## Mash screen for QC
 
+Run mash
+
+```
+./mash-Linux64-v2.0/mash screen 				\
+	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
+	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail
+```
 
 
 
