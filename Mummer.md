@@ -1,4 +1,4 @@
-
+First, run Mummer.
 
     bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; nucmer ../chrom4.fasta MyAssembly.fasta -p MyPrefix "
 
@@ -8,10 +8,7 @@
 
     bsub "gnuplot MyPrefix.gp"
 
-
 Here an example with Canu - first all fragments assembled independently with ONT
-
-
 
  ![test](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/ONT_miniasm_rawNucmer.png)
 
@@ -74,8 +71,7 @@ TandemInsSum                     342                  565
 TandemInsAvg                  114.00               188.33
 
 ```
-This tells us now, that we have ~20% of unaligned nucleotides in the reference - which cant be found in the new assembly (in a meaningful match).
-On the other hand we do have additional 35% of unaligned bases in the other direction as well.
+This tells us now, that we have ~20% of unaligned nucleotides in the reference - which cant be found in the new assembly (in a meaningful match). On the other hand we do have additional 35% of unaligned bases in the other direction as well.
 
 It further tells us that we have 26Mbp assembled instead of 18.5Mbp which is not surprising considering the fact that we have 3x 1Mbp overhang in the design. The identity in between 1-1 alignments is 86% which is very low. This shows the biggest problem with miniasm - that we have at the end an error rate close to the original one.
 
