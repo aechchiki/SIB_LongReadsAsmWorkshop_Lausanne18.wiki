@@ -14,6 +14,10 @@ Here is the output of Bandage for PacBio assembly using Miniasm for group 1.
 
 ![Visualization example](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/bandage_miniasmPB1.png)
 
+## Coverage
+
+    bsub  -q lr_course   'module add UHTS/Analysis/BEDTools/2.26.0; \
+    bedtools genomecov -isam PB_chrom4_S${i}.miniasm.remap.sam -bga -g PB_chrom4_S${i}.miniasm.fasta > PB_chrom4_S${i}.miniasm..bedGraph'
 
  # Navigation
 
