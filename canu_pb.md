@@ -18,7 +18,7 @@ This time, please initiate a `screen` session prior to command execution:
 ```
 screen
 module add UHTS/Assembler/canu/1.6;
-canu  -pacbio-raw PB_chrom4_S${i}.reads.fasta  -d CanuPB${i} -p PB${i} genomeSize=5m &
+canu  -pacbio-raw PB_chrom4_S${i}.reads.fasta  -d CanuPB${i} -p PB${i} genomeSize=5m gridOptions="-q lr_course"
 ```
 
 This will generate a new directory `CanuPB{i}` and write assembly files in there.
