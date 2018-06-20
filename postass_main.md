@@ -20,16 +20,12 @@ ONT
  7. miniasm racon
  8. canu raw
 
-So for each of the assemblies we have to do now the similar steps first:
-
-
-concatenation of the assembled pieces:
+For each assembly, we need to concatenate the assemblies (4 in total each):
 
     bsub -q lr_course "cat assembly1.fasta assembly2.fasta assembly3.fasta assembly4.fasta > MyCombined.assembly.fasta"
 
 The problem now is that we get many sequences which are having the same name - crashing many programs.
-Lets fix this:
-
+Let's fix this:
 
     bsub -q lr_course "../software/correct_fasta_format.pl -i MyCombined.assembly.fasta -r -p MyPrefix > MyCombined.assembly.corrected.fasta"
 
