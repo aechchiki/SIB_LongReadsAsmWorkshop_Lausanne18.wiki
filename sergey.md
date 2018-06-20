@@ -19,24 +19,24 @@ module load UHTS/Analysis/mummer/4.0.0beta1
 
 ```
 
-trioCanu -p asm -d asmTrio			\
+bsub -q lr_course "trioCanu -p asm -d asmTrio			\
 	genomeSize=5m 			\
 	-haplotypeK12 K12.parental.fasta   	\
 	-haplotypeO157 O157.parental.fasta 	\
 	-pacbio-raw F1.fasta  -s spec.file	\
-	> trio.out 2>&1
+	> trio.out 2>&1"
 
 ```
 
 ### Het params
 
 ```
-canu -p asm -d asm 			\
+bsub -q lr_course "canu -p asm -d asm 			\
 	genomeSize=5m 			\
 	corOutCoverage=all 		\
 	corMhapSensitivity=high		\
 	-pacbio-raw F1.fasta  -s spec.file	\
-	> asm.out 2>&1
+	> asm.out 2>&1"
 ```
 
 
@@ -45,9 +45,9 @@ canu -p asm -d asm 			\
 Run mash
 
 ```
-./mash-Linux64-v2.0/mash screen 				\
+bsub -q lr_course "./mash-Linux64-v2.0/mash screen 				\
 	refseq.genomes+plasmid.k21s1000.msh F1.fasta 	\
-	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail
+	| awk '{if ($1 >= 0.995) print $0}' |sort -gk1 |tail"
 ```
 
 * Default Mash score uses union of sketches to estimate Jaccard
@@ -220,9 +220,14 @@ AvgIdentity                    99.98                99.98     |	AvgIdentity     
 
 ```
 
+### Compare to the reference
+
 ```
-mummerplot -p k12 --large --fat --png k12.1delta 
-mummerplot -p o157 --large --fat --png o157.1delta 
-mummerplot -p combined --large --fat --png combined.1delta
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \
+    mummerplot -p k12 --large --fat --png k12.1delta"
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \
+    mummerplot -p o157 --large --fat --png o157.1delta"
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \
+    mummerplot -p combined --large --fat --png combined.1delta"
 
 ```
