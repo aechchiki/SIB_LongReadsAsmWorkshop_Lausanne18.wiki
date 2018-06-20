@@ -172,9 +172,12 @@ diff -bwiy -W 200 asm/asm.report asmTrio/haplotypeK12/asm.report | less
 ## Compare to the reference 
 
 ```
-dnadiff -p k12 references/k12.fasta asmTrio/haplotypeK12/asm.contigs.fasta
-dnadiff -p o157 references/o157.fasta asmTrio/haplotypeO157/asm.contigs.fasta
-dnadiff -p combined references/combined.fasta asm/asm.contigs.fasta
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \ 
+   dnadiff -p k12 references/k12.fasta asmTrio/haplotypeK12/asm.contigs.fasta"
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \ 
+    dnadiff -p o157 references/o157.fasta asmTrio/haplotypeO157/asm.contigs.fasta"
+bsub -q lr_course "module load UHTS/Analysis/mummer/4.0.0beta1; \ 
+    dnadiff -p combined references/combined.fasta asm/asm.contigs.fasta"
 ```
 
 
