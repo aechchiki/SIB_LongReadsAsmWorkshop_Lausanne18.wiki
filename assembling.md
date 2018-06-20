@@ -12,7 +12,7 @@ Before we start with the assembly process we have to provide some kind of struct
 1. Navigate to your working directory:  
 
 ```
-cd scratch/cluster/monthly/
+cd scratch/cluster/weekly/
 ```
 
 2. Generate a folder with the name of your userID: 
