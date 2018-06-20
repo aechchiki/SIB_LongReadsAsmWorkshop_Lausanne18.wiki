@@ -26,8 +26,8 @@ Index the bam file
 
 calculate the coverage over the assembled pieces
 
-    bsub  -q lr_course   'module add UHTS/Analysis/BEDTools/2.26.0; \
-    bedtools genomecov -ibam ONT_chrom4_S${i}.miniasm.remap.bam -bga -g ONT_chrom4_S${i}.miniasm.fasta > ONT_chrom4_S${i}.miniasm..bedGraph'
+    bsub  -q lr_course   "module add UHTS/Analysis/BEDTools/2.26.0; \
+    bedtools genomecov -ibam ONT_chrom4_S${i}.miniasm.remap.bam -bga -g ONT_chrom4_S${i}.miniasm.fasta > ONT_chrom4_S${i}.miniasm..bedGraph"
 
  # Navigation
 
