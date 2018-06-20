@@ -1,4 +1,6 @@
-Here at the example of the entire CHR4 as present in TAIR10, so that we can later compare our results to what we expect to find from the reference.
+We can fetch the entire CHR4 as present in TAIR10, so that we can later compare our results to what we expect to find from the reference.
+
+First, we import the module for BUSCO:
 
       module add UHTS/Analysis/busco/3.0.2;
 
