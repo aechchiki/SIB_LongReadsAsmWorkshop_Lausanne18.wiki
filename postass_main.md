@@ -12,13 +12,13 @@ PacBio
  2. miniasm racon
  3. miniasm quiver
  4. canu raw
- 5. canu quiver
+
 
 ONT
 
- 6. miniasm raw
- 7. miniasm racon
- 8. canu raw
+ 5. miniasm raw
+ 6. miniasm racon
+ 8. canu
 
 Get those from:
 
