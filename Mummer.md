@@ -1,4 +1,4 @@
-First, run [Mummer](http://mummer.sourceforge.net/).
+\First, run [Mummer](http://mummer.sourceforge.net/).
 
     bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; \
         nucmer chrom4.fasta MyAssembly.fasta -p MyPrefix "
@@ -35,7 +35,8 @@ another nice way to visualize this, Dot [link](https://github.com/dnanexus/dot):
 
 It further contains another piece of the mummer suite `dnadiff` which summarizes the above in quantitative numbers:
 
-    bsub "module add UHTS/Analysis/mummer/4.0.0beta1; dnadiff -d MyPrefix.delta -p MyPrefix"
+    bsub "module add UHTS/Analysis/mummer/4.0.0beta1; \
+       dnadiff -d MyPrefix.delta -p MyPrefix"
 
 Which generates a report similar to the below one (again similar example as above for combined Canu assembled fragments):
 
