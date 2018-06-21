@@ -16,7 +16,7 @@ Let's first split the Augustus output into `.gff` annotation & protein `.fasta` 
 
 We are mostly interested in proteins which are similar on the global-global level. Therefore we use [ggsearch](http://nebc.nox.ac.uk/bioinformatics/docs/ggsearch.html) from the [fasta-suite](https://www.ebi.ac.uk/Tools/sss/fasta/?).
 
-    bsub -q lr_course -n 5 -R "span[hosts=1]" "module add SequenceAnalysis/SequenceAlignment/fasta/36.3.8f;  ggsearch36  -b 1 -d 0 -E 1e-5 -m 8 -T 5 MyAssembly.Augustus.fasta ../chrom4.Augustus.fasta > MyAssembly.Augustus.ggsearch.out
+    bsub -q lr_course -n 5 -R "span[hosts=1]" "module add SequenceAnalysis/SequenceAlignment/fasta/36.3.8f;  ggsearch36  -b 1 -d 0 -E 1e-5 -m 8 -T 5 MyAssembly.Augustus.fasta ../chrom4.Augustus.fasta > MyAssembly.Augustus.ggsearch.out"
 
 Here, we used parameters:
 
