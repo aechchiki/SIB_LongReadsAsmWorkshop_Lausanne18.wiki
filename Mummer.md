@@ -10,6 +10,13 @@ First, run [Mummer](http://mummer.sourceforge.net/).
 
     bsub "gnuplot MyPrefix.gp"
 
+Note: for MacOS users, you can visualize the file locally if the output ps file outcomes zoomed, then re-run the second and third command here above, without the `--large` option:
+
+```
+bsub -q lr_course "module add UHTS/Analysis/mummer/4.0.0beta1; \
+        mummerplot --layout --postscript MyPrefix.delta -p MyPrefix; gnuplot MyPrefix.gp "
+```
+
 Here an example with Canu - first all fragments assembled independently with ONT
 
  ![test](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/ONT_miniasm_rawNucmer.png)
