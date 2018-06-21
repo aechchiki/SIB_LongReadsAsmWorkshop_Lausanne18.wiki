@@ -18,6 +18,11 @@ We are mostly interested in proteins which are similar on the global-global leve
 
     bsub -q lr_course -n 5 -R "span[hosts=1]" "module add SequenceAnalysis/SequenceAlignment/fasta/36.3.8f;  ggsearch36  -b 1 -d 0 -E 1e-5 -m 8 -T 5 MyAssembly.Augustus.fasta chrom4.Augustus.fasta > MyAssembly.Augustus.ggsearch.out"
 
+Note: take the `chrom4.Augustus.fasta` from: 
+```
+/scratch/cluster/monthly/eschmid/workshop_assembly/ATH
+```
+
 Here, we used parameters:
 
   - `-b 1` reports only the best hit
