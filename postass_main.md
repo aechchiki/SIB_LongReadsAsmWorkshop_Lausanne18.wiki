@@ -20,6 +20,13 @@ ONT
  7. miniasm racon
  8. canu raw
 
+Get those from:
+
+```
+/scratch/beegfs/weekly/teacher
+```
+
+
 For each assembly, we need to concatenate the assemblies (4 in total each):
 
     bsub -q lr_course "cat assembly1.fasta assembly2.fasta assembly3.fasta assembly4.fasta > MyCombined.assembly.fasta"
