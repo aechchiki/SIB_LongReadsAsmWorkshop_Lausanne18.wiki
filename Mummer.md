@@ -14,7 +14,8 @@
 
 ```
 bsub -q lr_course "module add UHTS/Analysis/mummer/4.0.0beta1; \
-        mummerplot --layout --postscript MyPrefix.delta -p MyPrefix; gnuplot MyPrefix.gp "
+        mummerplot --layout --postscript MyPrefix.delta -p MyPrefix; \
+        gnuplot MyPrefix.gp "
 ```
 
 Here an example with Canu - first all fragments assembled independently with ONT
