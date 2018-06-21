@@ -3,6 +3,8 @@
     bsub -q lr_course  -n 10 -R "span[hosts=1]" "  module add UHTS/Analysis/mummer/4.0.0beta1; \
         nucmer chrom4.fasta MyAssembly.fasta -p MyPrefix "
 
+Note: you can find the file `chrom4.fasta` in the directory: `/scratch/cluster/monthly/eschmid/workshop_assembly/ATH`
+
     bsub -q lr_course "module add UHTS/Analysis/mummer/4.0.0beta1; \
         mummerplot --layout --large  --postscript MyPrefix.delta -p MyPrefix"
 
