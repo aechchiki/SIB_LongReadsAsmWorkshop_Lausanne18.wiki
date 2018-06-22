@@ -1,5 +1,11 @@
 Just a very brief page summarizing a view obtained results.
 
+This was the finally used strategy:
+
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/assemblyStrategy.png)
+
+which gave us the following results.
+
 
 | assembly                           	| augustus predicted genes # 	|  globally similar to reference #  	| BUSCO missing 	| Mummer % bp mapped from Ref 	| Mummer % identity of 1-1 matches 	|
 |------------------------------------	|----------------------------	|-----------------------------------	|---------------	|-----------------------------	|----------------------------------	|
@@ -12,3 +18,7 @@ Just a very brief page summarizing a view obtained results.
 | ONT | canu raw  ( not fragmented!) 	| 3609                       	| 997                               	| 1386          	| 94 %                        	| 95.4 %                           	|
 
 Importantly,  the Canu raw of ONT did not work for the fragments which we generated and only produces results when the entire genome was assembled and then subset to the chromosome 4. Therefore it is the **only one with no overlapping regions**.
+
+Obviously there were time wise restrictions during this course, but the following strategy is recommended for a general *de novo* assembly strategy:
+
+![](https://github.com/aechchiki/LongReadsWorkshop_PlantGenomeAssembly/blob/master/media/assemblyStrategy_optimal.png)
