@@ -3,8 +3,7 @@
  This page contains the teaching material for the hands-on session of the course **Long reads applied to plant genome assembling** (SIB/CUSO).
 
 * [SIB/CUSO course program & schedule](https://biologie.cuso.ch/index.php?id=1741&L=0&tx_displaycontroller[showUid]=4089)
-* [Course page (feedback, slides)](https://edu.sib.swiss/course/view.php?id=347)
-  remember to login to access the content!
+* [Course page (feedback, slides)](https://edu.sib.swiss/course/view.php?id=347) -  login to access the content!
 * [[Contributors to this tutorial  | contributors ]]
 
 
