@@ -6,6 +6,10 @@ This was the finally used strategy:
 
 which gave us the following results.
 
+**Important**: keep in mind that we assembled 1 Mbp overlapping regions and therefore except many duplicated predicted proteins. So the absolute number of predicted proteins is less telling than the number of globally similar ones from the reference obtained.
+
+The gene prediction on ATH chromosome 4 resulted with Augustus in 4341 proteins.
+
 
 | assembly                          	| augustus predicted genes # 	|  globally similar to reference #  	| BUSCO missing 	| Mummer % bp mapped from Ref 	| Mummer % identity of 1-1 matches 	|
 |------------------------------------	|----------------------------	|-----------------------------------	|---------------	|-----------------------------	|----------------------------------	|
